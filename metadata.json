@@ -1,0 +1,6 @@
+{
+  "name": "AmpDeck",
+  "description": "Static client-side MP3 and MP4 media player featuring Winamp-style real-time visualizers, a 10-band equalizer, video controls, A-B looping, and playlist management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
